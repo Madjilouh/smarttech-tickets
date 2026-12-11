@@ -68,7 +68,7 @@ L'intranet et l'application sont en HTTP simple, le certificat FTPS est auto-sig
 
 ## Auteurs
 
-Madiou Sarr et [nom du binôme].
+Madiou Sarr et [Mouhamadou Mourtalla Souvaré](https://github.com/souvaremourtada-boop).
 
 ---
 
